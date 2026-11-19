@@ -11,6 +11,3 @@
 | --- | --- |
 | [测试管理平台](https://github.com/gandofv/test-management-platform-new) | 创建测试项目、分配任务，再跟踪进度。后端用 Spring Boot、MyBatis-Plus 和 MySQL，前端用 Vue 3 和 TypeScript。 |
 | [PairScope · 最近点对实验室](https://github.com/gandofv/pairscope) | 离分割线最近的两个点，彼此也最近吗？拖动点的位置，逐步观察分治算法比较了哪些点。下载后直接打开 `index.html` 就能试。 |
-| [在线点餐](https://github.com/gandofv/vue-food-ordering-cli) | 按分类挑菜、调整购物车数量，看订单总价随之更新。这是一个用 Vue 3 和 Vite 写的前端练习。 |
-
-最近在学分治算法和并行计算，接下来想用 Python 做一些机器学习实验。
