@@ -3,7 +3,6 @@
 **AI Agent 开发 · 后端工程**  
 University of Leeds · MSc Advanced Computer Science
 
-我在做能调用工具、核对信息来源的 AI Agent。我常问自己，Agent 给出一条线索时，用户能不能查到依据？一次模型调用中途断开时，系统能不能说清它执行到了哪一步、花了多少钱？
 
 ## [MarketLens](https://github.com/gandofv/MarketLens) · 市场研究 Agent
 
