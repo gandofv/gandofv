@@ -29,7 +29,6 @@ TestPilot 保留首次失败和复测结果，并对照最近五次执行记录�
 - **设计与执行** — 从 OpenAPI 文档生成用例草稿，也可以接入 Groq，用自然语言描述测试需求。审核后，Go 引擎按接口依赖执行请求，自动传递 Token 和订单 ID。
 - **诊断与跟踪** — Agent 结合状态码、历史记录和复测结果给出排查建议。重复失败会合并到同一张 Bug 工单，已关闭的问题复现时自动重开。
 
-**常用工具**　Python · Java · Go · JavaScript · FastAPI · Spring Boot · SQLite · Docker
 
 <details>
 <summary>更多项目 · 后端、测试开发与算法</summary>
