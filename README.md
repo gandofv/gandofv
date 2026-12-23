@@ -4,6 +4,16 @@
 University of Leeds · MSc Advanced Computer Science
 
 
+## [TestPilot Go](https://github.com/gandofv/testpilot-go) · Agent 驱动的综合测试平台
+
+**覆盖测试管理、自动化执行、缺陷跟踪与 Agent 评测的完整流程。**
+
+TestPilot 基于 Go 构建，将测试项目、任务、用例集、实时日志、质量报告和 Bug 工单统一到一个平台。
+
+- **测试管理与执行** — 管理项目、测试套件和任务，执行 HTTP 接口测试，通过 SSE / WebSocket 查看实时日志，导出 HTML、PDF 和 Excel 报告。
+- **AI 测试 Agent** — 从 OpenAPI 或自然语言生成可审核用例，按依赖执行请求，并结合历史记录与复测结果辅助故障诊断、合并重复工单。
+- **Agent 评测中心** — 使用 10 个可复现的合成场景，对照规则引擎与可选模型的故障分类准确率、误报、漏报及耗时，记录评测历史。
+
 ## [MarketLens](https://github.com/gandofv/MarketLens) · 市场研究 Agent
 
 **一只股票突然大涨，值得先查什么？**
@@ -19,16 +29,6 @@ MarketLens 会先对齐行情时间，比较个股和市场基准的涨跌幅。
 
 - **调用前** — 比较模型单价和近期首字延迟，按成员预算预留费用。
 - **调用后** — 查看每次请求的 Token 用量和实际扣费。断线时，客户端先用原请求编号查询处理状态，避免盲目重发。
-
-## [TestPilot Go](https://github.com/gandofv/testpilot-go) · 接口测试 Agent
-
-**接口第一次失败，复测却通过了，这次该怎么算？**
-
-TestPilot 保留首次失败和复测结果，并对照最近五次执行记录，帮助排查间歇性故障。
-
-- **设计与执行** — 从 OpenAPI 文档生成用例草稿，也可以接入 Groq，用自然语言描述测试需求。审核后，Go 引擎按接口依赖执行请求，自动传递 Token 和订单 ID。
-- **诊断与跟踪** — Agent 结合状态码、历史记录和复测结果给出排查建议。重复失败会合并到同一张 Bug 工单，已关闭的问题复现时自动重开。
-
 
 <details>
 <summary>更多项目 · 后端、测试开发与算法</summary>
