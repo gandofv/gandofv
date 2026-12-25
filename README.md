@@ -3,32 +3,35 @@
 **AI Agent 开发 · 后端工程**  
 University of Leeds · MSc Advanced Computer Science
 
-
 ## [TestPilot Go](https://github.com/gandofv/testpilot-go) · Agent 驱动的综合测试平台
 
-**覆盖测试管理、自动化执行、缺陷跟踪与 Agent 评测的完整流程。**
+**Go · Agent Engineering · Automated Testing**
 
-TestPilot 基于 Go 构建，将测试项目、任务、用例集、实时日志、质量报告和 Bug 工单统一到一个平台。
+一站式测试管理与自动化平台，覆盖用例设计、任务执行、实时日志、质量报告与缺陷跟踪。
 
-- **测试管理与执行** — 管理项目、测试套件和任务，执行 HTTP 接口测试，通过 SSE / WebSocket 查看实时日志，导出 HTML、PDF 和 Excel 报告。
-- **AI 测试 Agent** — 从 OpenAPI 或自然语言生成可审核用例，按依赖执行请求，并结合历史记录与复测结果辅助故障诊断、合并重复工单。
-- **Agent 评测中心** — 使用 10 个可复现的合成场景，对照规则引擎与可选模型的故障分类准确率、误报、漏报及耗时，记录评测历史。
+- **自主测试执行**：从 OpenAPI 或自然语言生成可审核用例，按依赖和优先级执行，支持 SSE / WebSocket 实时日志。
+- **可靠性与故障诊断**：校验模型决策、拒绝循环依赖，结合历史和受控复测诊断故障，模型异常时降级至本地规则。
+- **Agent Evaluation**：10 个分类场景 + 9 个隔离执行场景，评测分类准确率、误报漏报、调度及复测行为；接入 GitHub Actions 自动验证。执行评测使用模拟模型响应。
 
-## [MarketLens](https://github.com/gandofv/MarketLens) · 市场研究 Agent
+## [MarketLens](https://github.com/gandofv/MarketLens) · AI 金融研究 Agent
 
-**一只股票突然大涨，值得先查什么？**
+**Python · Tool Calling · Evidence Grounding**
 
-MarketLens 会先对齐行情时间，比较个股和市场基准的涨跌幅。发现异常时，它会追加对照标的，再从当时已经发布的新闻中筛选线索。打开「调查过程」，就能逐步核对数据和新闻原文。
+面向股票和 ETF 的本地研究工作台，结合行情、基准和新闻生成可核查的异动调查与市场简报。
 
-- **模型能做什么** — 可选的 Ollama 本地模型只能从已有新闻标题中选出最多三条线索，每条都要对应有效的证据编号。
-- **模型失效怎么办** — 模型不可用或返回无效编号时，系统回退到关键词筛选。报告保留原始出处，方便读者判断新闻与行情的关系。
+- **自主研究**：对齐交易时段、比较基准与相关标的，从多源新闻中筛选异动线索。
+- **工具调用与上下文**：简报 Agent 按需读取区间回撤、上期表现、已有调查与研究笔记，使用本地 SQLite 保存研究记忆。
+- **证据约束与降级**：校验引用、部分事实和归因措辞；模型不可用或输出异常时回退至规则与原始证据。
 
-## [MiniGateway](https://github.com/gandofv/MiniGateway) · 模型网关
+## [MiniGateway](https://github.com/gandofv/MiniGateway) · 高可靠性 LLM API 网关
 
-为小团队搭建的轻量网关，把模型选择、用量统计和费用结算放在一起。
+**Python · API Gateway · Reliability Engineering**
 
-- **调用前** — 比较模型单价和近期首字延迟，按成员预算预留费用。
-- **调用后** — 查看每次请求的 Token 用量和实际扣费。断线时，客户端先用原请求编号查询处理状态，避免盲目重发。
+面向小团队的轻量模型网关，统一模型调用、成员额度、使用记录与费用结算。
+
+- **调用链路**：流式响应、模型选择、首字延迟统计与并发控制。
+- **计量与风控**：Token 计量、预算预扣、幂等请求编号与异常对账，避免盲目重试及重复结算。
+- **稳定性设计**：模型级故障隔离、恢复探测、健康巡检与加密备份，支持 Docker Compose 部署。
 
 <details>
 <summary>更多项目 · 后端、测试开发与算法</summary>
